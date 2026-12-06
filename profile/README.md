@@ -1,6 +1,6 @@
 # Automation Boutique
 
-Automation & AI for treasury and finance teams. We are a small, Netherlands-based team of treasury and automation specialists.
+Automation & AI for treasury and finance teams. We are a Netherlands-based team of treasury and automation specialists, with 30+ years of treasury automation experience between us.
 
 ## NineAnts
 
